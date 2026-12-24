@@ -36,3 +36,7 @@ pnpm install
 
 pnpm run dev
 ```
+
+---
+
+Maintained by [Mohamed Gado](https://www.mohamedgado.com).
